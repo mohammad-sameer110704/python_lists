@@ -1,0 +1,2 @@
+def sum(arr,):
+    pass
