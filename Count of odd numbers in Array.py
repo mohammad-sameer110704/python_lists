@@ -1,1 +1,1 @@
-def countOdd(self, arr, n):
+def countOdd(self, arr):
