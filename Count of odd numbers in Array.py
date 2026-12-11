@@ -3,7 +3,6 @@ def countOdd(arr):
     for num in arr:
         if num % 2 != 0:
             c += 1
-            
-    pass
+
 arr = list(map(int,input("Enter list elements : ").split()))
 countOdd(arr)
