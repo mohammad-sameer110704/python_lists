@@ -1,0 +1,2 @@
+def arraySortedOrNot(arr):
+    pass
