@@ -1,5 +1,4 @@
-class Solution:
-    def mostFrequentElement(self, nums):
+    def mostFrequentElement(nums):
         freq={}
         for num in nums:
             if num in freq:
@@ -13,4 +12,3 @@ class Solution:
                 hf = count
                 ans = num
         return ans
-     
