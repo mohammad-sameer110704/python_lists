@@ -12,3 +12,5 @@ def mostFrequentElement(nums):
             hf = count
             ans = num
     return ans
+nums = list(map(int,input("Enter List Elements : ").split()))
+print(mostFrequentElement(nums))
