@@ -10,4 +10,6 @@ def majorityElementTwo(nums):
         if value > len(nums)/3 :
             o.append(key)
     return o
+nums = list(map(int,input("Enter List Elements : ").split()))
+print(majorityElementTwo(nums))
                 
