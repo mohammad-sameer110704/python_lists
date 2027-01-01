@@ -5,9 +5,9 @@ def majorityElement(nums):
             count[num] = count[num] + 1
         else :
             count[num] = 1
-    for value in count.value():
+    for key,value in count.items():
         if value > len(nums)/2:
-            return value
+            return key
 nums = list(map(int,input().split()))
 print(majorityElement(nums))
         
