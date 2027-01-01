@@ -8,4 +8,6 @@ def majorityElement(nums):
     for value in count.value():
         if value > len(nums)/2:
             return value
+nums = list(map(int,input().split()))
+print(majorityElement(nums))
         
